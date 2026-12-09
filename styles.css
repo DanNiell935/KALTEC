@@ -1,0 +1,266 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #080b16;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* BARRA DE NAVEGACIÓN */
+header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0d1222;
+    border-bottom: 1px solid #202944;
+    position: sticky;
+    top: 0;
+}
+
+header h2 {
+    color: #58a6ff;
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    color: #c5cce0;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #58a6ff;
+}
+
+/* SECCIONES */
+section {
+    padding: 100px 10%;
+    min-height: 300px;
+}
+
+#inicio {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background: radial-gradient(
+        circle at 80% 40%,
+        #18244b 0%,
+        #080b16 55%
+    );
+}
+
+#inicio p:first-child {
+    color: #58a6ff;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+#inicio h1 {
+    font-size: clamp(36px, 6vw, 65px);
+    max-width: 850px;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+#inicio p {
+    color: #aab4cc;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* BOTÓN */
+#inicio a {
+    background: linear-gradient(90deg, #2878ff, #8b5cf6);
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#inicio a:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px #2878ff55;
+}
+
+/* TÍTULOS */
+section h2 {
+    font-size: 34px;
+    margin-bottom: 25px;
+    color: #58a6ff;
+}
+
+section p {
+    color: #b8c1d6;
+    max-width: 750px;
+}
+
+/* PROYECTOS */
+#proyectos {
+    background-color: #0d1222;
+}
+
+/* CONTACTO */
+#contacto {
+    background-color: #080b16;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #0d1222;
+    border-top: 1px solid #202944;
+    color: #7f8ba6;
+}
+
+/* TARJETAS DE PROYECTOS */
+
+.descripcion {
+    margin-bottom: 35px;
+}
+
+.contenedor-proyectos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.tarjeta {
+    background-color: #111a30;
+    border: 1px solid #263657;
+    border-radius: 12px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    border-color: #58a6ff;
+    box-shadow: 0 10px 30px #2878ff22;
+}
+
+.tarjeta h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.tarjeta p {
+    color: #aab4cc;
+    margin-bottom: 20px;
+}
+
+.tarjeta span {
+    color: #58a6ff;
+    font-size: 13px;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 768px) {
+    .contenedor-proyectos {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+/* SECCIÓN DE CONTACTO */
+
+.contacto-contenido {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    margin-top: 35px;
+}
+
+.contacto-info h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.contacto-info p {
+    color: #aab4cc;
+}
+
+#formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#formulario-contacto input,
+#formulario-contacto textarea {
+    width: 100%;
+    padding: 15px;
+    background: #111a30;
+    border: 1px solid #263657;
+    border-radius: 8px;
+    color: white;
+    font-family: Arial, sans-serif;
+    outline: none;
+}
+
+#formulario-contacto input:focus,
+#formulario-contacto textarea:focus {
+    border-color: #58a6ff;
+}
+
+#formulario-contacto textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+#formulario-contacto button {
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #2878ff, #8b5cf6);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#formulario-contacto button:hover {
+    transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .contacto-contenido {
+        grid-template-columns: 1fr;
+    }
+}
+
